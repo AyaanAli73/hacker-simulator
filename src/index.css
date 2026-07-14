@@ -27,9 +27,9 @@ html, body, #root {
   background-color: var(--bg-desktop); user-select: none;
 }
 
-:: scrollbar { width: 6px; height: 6px; }
-:: scrollbar-track { background: transparent; }
-:: scrollbar-thumb { background: var(--border-color); border-radius: 4px; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 4px; }
 
 /* ============ ANIMATIONS ============ */
 @keyframes windowOpen {

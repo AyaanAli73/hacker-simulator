@@ -40,7 +40,7 @@ export const FirewallApp: React.FC = () => {
         lastHit: `${Math.floor(Math.random() * 10)}s ago`,
       })));
     }, 1500);
-    return () => clearInterval(intervalRef.current);
+    return () => clearInterval(intervalRef.current as ReturnType<typeof setInterval>);
   }, []);
 
   const handleBlock = (id: number) => {

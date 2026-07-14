@@ -30,7 +30,7 @@ export const ScrambledText: React.FC<ScrambledTextProps> = ({ text, className = 
           delay,
           duration,
           easing: 'easeOutQuad',
-          update: function(a) {
+          update: function(a: any) {
             const progress = Math.floor(Number(a.animations[0].currentValue));
             
             let newText = '';
